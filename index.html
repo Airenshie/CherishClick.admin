@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CherishClick | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="admin.html">
+            <span class="brand-icon">✦</span>
+            CherisClick <span class="admin-label">ADMIN</span>
+        </a>
+
+        <nav>
+            <a class="nav-link" href="index.html">View Website ↗</a>
+            <button id="logout-btn" class="btn secondary hidden" type="button">
+                Log Out
+            </button>
+        </nav>
+    </header>
+    <main>
+
+        <section id="admin-login" class="page active">
+
+            <div class="login-wrapper">
+
+                <div class="login-decoration">
+                    <div class="decoration-circle">✦</div>
+                    <p class="eyebrow">CHERISCLICK MANAGEMENT</p>
+                    <h1>Your Events.<br>Your Dashboard.</h1>
+                    <p>
+                        Manage reservations and keep every celebration
+                        organized in one place.
+                    </p>
+                </div>
+
+                <div class="panel login-panel">
+
+                    <div class="login-heading">
+                        <div class="aside-icon">⌘</div>
+                        <p class="eyebrow">ADMINISTRATION</p>
+                        <h2>Welcome Back!</h2>
+                        <p class="small-muted">
+                            Log in to manage your photo booth reservations.
+                        </p>
+                    </div>
+
+                    <form id="login-form">
+
+                        <label for="admin-pin">Administrator PIN</label>
+                        <input
+                            id="admin-pin"
+                            type="password"
+                            placeholder="Enter your PIN"
+                            required
+                        >
+
+                        <button class="btn primary" type="submit">
+                            Log In to Dashboard →
+                        </button>
+
+                        <p id="login-error" class="error-text"></p>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="admin-dashboard" class="page">
+
+            <div class="dashboard-heading">
+                <div>
+                    <p class="eyebrow">MANAGEMENT AREA</p>
+                    <h1>Dashboard Overview</h1>
+                    <p class="small-muted">
+                        Welcome to your CherishClick booking management system.
+                    </p>
+                </div>
+
+                <div class="dashboard-date">
+                    <span>✦</span> Admin Workspace
+                </div>
+            </div>
+
+            <div class="stats">
+
+                <article class="stat stat-purple">
+                    <div class="stat-top">
+                        <span>Total Bookings</span>
+                        <span class="stat-icon">▣</span>
+                    </div>
+                    <strong id="total-count">0</strong>
+                    <small>All reservations</small>
+                </article>
+
+                <article class="stat stat-yellow">
+                    <div class="stat-top">
+                        <span>Pending</span>
+                        <span class="stat-icon">◷</span>
+                    </div>
+                    <strong id="pending-count">0</strong>
+                    <small>Awaiting confirmation</small>
+                </article>
+
+                <article class="stat stat-green">
+                    <div class="stat-top">
+                        <span>Confirmed</span>
+                        <span class="stat-icon">✓</span>
+                    </div>
+                    <strong id="confirmed-count">0</strong>
+                    <small>Approved reservations</small>
+                </article>
+
+                <article class="stat stat-blue">
+                    <div class="stat-top">
+                        <span>Completed</span>
+                        <span class="stat-icon">★</span>
+                    </div>
+                    <strong id="completed-count">0</strong>
+                    <small>Finished events</small>
+                </article>
+
+            </div>
+
+            <div class="panel records-panel">
+
+                <div class="records-heading">
+
+                    <div>
+                        <p class="eyebrow">RESERVATION MANAGEMENT</p>
+                        <h2>Customer Bookings</h2>
+                        <p class="small-muted">
+                            View, search, and update customer reservations.
+                        </p>
+                    </div>
+
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input
+                            type="search"
+                            id="search-bookings"
+                            class="search"
+                            placeholder="Search customer or reference..."
+                        >
+                    </div>
+
+                </div>
+
+                <div class="table-wrap">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>REFERENCE</th>
+                                <th>CUSTOMER</th>
+                                <th>EVENT</th>
+                                <th>DATE & TIME</th>
+                                <th>PACKAGE</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="booking-rows"></tbody>
+                    </table>
+
+                </div>
+
+                <p id="empty-records" class="empty-state hidden">
+                    No booking records found.
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <span>✦ CherishClick Admin</span>
+        <span>Booking Management System © 2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
